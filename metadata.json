@@ -1,0 +1,6 @@
+{
+  "name": "Gemini Chat",
+  "description": "Интеллектуальный AI-чат в стиле Gemini с готовым подключением, потоковыми ответами, поиском в сети и поддержкой файлов.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
